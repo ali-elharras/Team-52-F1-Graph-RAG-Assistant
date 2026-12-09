@@ -17,4 +17,4 @@ For a question, the assistant finds the names and the question type, runs a fixe
 * **Podium prediction:** the app says podium when the probability is at least 28.4%. On five test races (three podium, two not), it matched the real result every time.
 * **Limits:** the data ends in 2024 and has no lap times, tyres or weather. A few questions with unusual wording still get a request to rephrase. The report lists our open problems.
 
-Everything is in the milestone3 folder. Start with milestone3/README.md to see how to run the app. Our report is milestone3/Team 52 Milestone 3 Report.pdf.
+Everything is in the [milestone3](milestone3) folder. Start with [milestone3/README.md](milestone3/README.md) to see how to run the app. Our report is [milestone3/Team 52 Milestone 3 Report.pdf](<milestone3/Team 52 Milestone 3 Report.pdf>).
