@@ -1,0 +1,28 @@
+2026-12-05 22:27:22.925 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+PASS  app loads on the chat view  
+PASS  question is answered by two models  [True, True]
+PASS  retrieval trace is shown  
+PASS  follow-up reuses the cache  
+PASS  out of scope is refused without a trace  
+PASS  prediction request opens the prediction view  
+PASS  driver and race boxes are filled from the message  
+PASS  typed value is used and marked  
+PASS  prediction shows probability, class and actual finish  {'Podium probability': '48.8%', 'Prediction': 'PODIUM', 'Actual finish': 'P1'}
+PASS  choosing another driver loads their values  0.197 -> 0.288
+PASS  chosen driver and race are predicted  {'Podium probability': '40.4%', 'Prediction': 'PODIUM', 'Actual finish': 'P4'}
+PASS  out of range value gives no probability  
+PASS  missing value gives no probability  
+2026-12-05 22:28:00.065 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASS  manual form starts empty  
+PASS  empty form gives no probability  
+2026-12-05 22:28:00.470 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASS  wrong API key: both columns show only 'API connection error'  ['API connection error', 'API connection error']
+PASS  wrong API key: both columns still show the facts  
+PASS  wrong API key: prediction still shown, with the error and a plain explanation  
+2026-12-05 22:28:03.482 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASS  no API key: both columns show only 'API connection error'  ['API connection error', 'API connection error']
+PASS  no API key: both columns still show the facts  
+PASS  no API key: prediction still shown, with the error and a plain explanation  
+
+ALL CHECKS PASSED

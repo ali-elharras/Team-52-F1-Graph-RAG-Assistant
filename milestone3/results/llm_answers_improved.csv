@@ -1,0 +1,136 @@
+item,intent,question,style,model,answer,latency,input_tokens,output_tokens,causal_language,explanation_fidelity,extras,faithful
+33,podium_prediction,Predict Max Verstappen at the 2022 Belgian Grand Prix,zero_shot,openai/gpt-oss-120b,"The model gives Max Verstappen a **57.4 percentage points** chance of finishing on the podium at the 2022 Belgian Grand Prix.
+
+**What pushed the odds up**  
+- **Grid penalty (places)** 13 → up about **40.0 percentage points**  
+- **Team average best finish, last 5 races** 1.4 → up about **24.0 percentage points**  
+- **Driver podium rate, last 5 races** 0.8 → up about **18.1 percentage points**  
+- **Driver wins this season before race** 8 → up about **16.0 percentage points**
+
+**What pushed the odds down**  
+- **Grid position (slot)** 14 → down about **‑17.8 percentage points**  
+- **Team podium rate, last 5 races** 0.5 → down about **‑2.6 percentage points**  
+- **Driver average finish, last 5 races** 2.4 → down about **‑2.5 percentage points**  
+- **Q1 gap to fastest (%)** 0.0 → down about **‑1.9 percentage points**
+
+For background, Verstappen has already won once at Spa‑Francorchamps and holds a strong career podium rate of 45.5 percentage points.",1.559,1091,408,False,1.0,,True
+33,podium_prediction,Predict Max Verstappen at the 2022 Belgian Grand Prix,zero_shot,qwen/qwen3.8-27b,"The model estimates Max Verstappen’s podium probability at 57.4%. The biggest factor pushing this up is the Grid penalty (places), valued at 13, which added about 40.0 percentage points. Next, the Team average best finish, last 5 races, at 1.4, pushed the probability up by about 24.0 percentage points. On the downside, the Grid position (slot), at 14, reduced the probability by about 17.8 percentage points. Finally, the Team podium rate, last 5 races, at 0.5, lowered it by about 2.6 percentage points.
+
+For context, Verstappen’s earlier record at Spa shows 3 podiums in 7 races. Additionally, Red Bull’s reliability was 0.843 in 2021-2022. These factors collectively shape the model’s estimate.",3.513,2115,192,False,1.0,,True
+33,podium_prediction,Predict Max Verstappen at the 2022 Belgian Grand Prix,zero_shot,allam-2-7b,"In the 2022 Belgian Grand Prix, the Formula 1 model predicts a 57.4% chance of Max Verstappen, driving for the Red Bull team, finishing on the podium. Let's break down the main factors contributing to this prediction:
+
+1. Max Verstappen started from 14th position on the grid, which reduced the probability by about 17.8 points (14% in percentage points).
+2. Max Verstappen's team, Red Bull, has an average best finish of 1.4 in the last 5 races, which increased the probability by about 24.0 points (24% in percentage points).
+3. Max Verstappen's starting position (13th) increased the probability by about 40.0 points (40% in percentage points).
+4. Max Verstappen's team, Red Bull, has a podium rate of 0.5 in the last 5 races, which decreased the probability by about 2.6 points (2.6% in percentage points).
+
+In simple terms, the model considers Max Verstappen starting from 13th position, his team's strong performance, and his own good performance in the last races as positive factors. However, the team's lower podium rate in the last 5 races is a negative factor. The model estimates that these factors contribute to a 57.4% chance of Max Verstappen finishing on the podium at the 2022 Belgian Grand Prix.",0.857,1236,341,False,0.6666666666666666,,True
+34,podium_prediction,Predict Lando Norris at the 2024 Abu Dhabi Grand Prix,zero_shot,openai/gpt-oss-120b,"Lando Norris has a **62.9 %** chance of finishing on the podium at the 2024 Abu Dhabi Grand Prix.  
+
+**What lifts the odds:**  
+- **Grid position (slot)** = 1, pushes the odds up by **54.6 percentage points**.  
+- **Team average best finish, last 5 races** = 4.2, pushes the odds up by **14.8 percentage points**.  
+- **Team championship position before race** = 1, adds about **6.1 percentage points**.  
+- **Driver championship position before race** = 2, adds about **5.5 percentage points**.  
+
+**What drags the odds down:**  
+- **Driver average finish, last 5 races** = 5.6, pulls the odds down by **1.5 percentage points**.  
+- **Q1 gap to fastest (%)** = 0.456, pulls the odds down by **1.3 percentage points**.  
+
+For context, Norris has never podiumed at Yas Marina in his five starts, and McLaren’s reliability this season is about 95.6 %.",1.23,1028,305,False,1.0,,True
+34,podium_prediction,Predict Lando Norris at the 2024 Abu Dhabi Grand Prix,zero_shot,qwen/qwen3.8-27b,"The model estimates Lando Norris has a 62.9% chance of finishing on the podium at the 2024 Abu Dhabi Grand Prix. This high figure is driven primarily by his Grid position (slot) of 1, which pushed the probability up by about 54.6 percentage points. The Team average best finish, last 5 races (4.2) also contributed significantly, adding about 14.8 percentage points.
+
+Conversely, two factors slightly reduced the estimate. His Driver average finish, last 5 races (5.6) pushed the probability down by about 1.5 percentage points, while his Q1 gap to fastest (%) (0.456) lowered it by about 1.3 percentage points.
+
+For context, Norris has never won or reached the podium at Yas Marina Circuit in his previous 5 visits there. Additionally, McLaren has maintained a 0.956 reliability rate over the last 90 entries. The model relies heavily on grid position and recent team performance to generate this specific prediction.",1.93,1021,222,False,1.0,,True
+34,podium_prediction,Predict Lando Norris at the 2024 Abu Dhabi Grand Prix,zero_shot,allam-2-7b,"In the 2024 Abu Dhabi Grand Prix, the Formula 1 race is predicted to have a podium probability of 62.9%. Let's break down the main factors influencing this prediction:
+
+1. Starting position (slot 1) had a significant impact, pushing the probability up by around 54.6 percentage points. This means that starting from the first position on the grid greatly increases Lando Norris's chances of finishing on the podium.
+2. McLaren's average finish in the last 5 races (4.2) also played a role, contributing to the probability increase by about 14.8 percentage points. This indicates that McLaren's overall performance in the previous races has boosted Lando Norris's podium chances.
+3. Lando Norris's average finish in the last 5 races (5.6) had a slight negative impact, decreasing the probability by around 1.5 percentage points. This suggests that Lando Norris's performance in his last 5 races has slightly reduced his podium chances.
+4. Q1 gap to fastest (0.456) had a minor negative influence on the probability, reducing it by about 1.3 percentage points. This suggests that Lando Norris's performance in Q1 compared to the fastest time had a small negative effect on his podium chances.
+
+In summary, Lando Norris's strong starting position, McLaren's recent performance, and his team's performance in the last 5 races contributed positively to his podium probability. However, his recent performance and Q1 gap to the fastest time had a minor negative impact.",0.622,1148,362,False,0.6666666666666666,,True
+35,podium_prediction,Predict Lance Stroll at the 2023 Monaco Grand Prix,zero_shot,openai/gpt-oss-120b,"Lance Stroll’s chance of making the podium at the 2023 Monaco Grand Prix is **1.9 %**.  
+
+**What pushed the estimate down:**  
+- Grid position (slot) 14 pushed it down by about **2.3 percentage points**.  
+- Driver podium rate, last 5 races 0.0 pushed it down by about **0.3 percentage points**.  
+- Driver career podium rate 0.024 pushed it down by about **0.2 percentage points**.  
+- Team podium rate, last 5 races 0.4 pushed it down by about **0.1 percentage points**.  
+
+**What pushed the estimate up:**  
+- Team average best finish, last 5 races 3.2 pushed it up by about **1.0 percentage points**.  
+- Team championship position before race 2 pushed it up by about **0.3 percentage points**.  
+- Driver championship position before race 8 pushed it up by about **0.1 percentage points**.  
+- Cars in the race 20 pushed it up by about **0.1 percentage points**.  
+
+For context, Stroll’s average finish at Monaco over his five previous starts is 14th, and Aston Martin’s reliability this season has been about 87 %.",1.608,1083,397,False,1.0,,True
+35,podium_prediction,Predict Lance Stroll at the 2023 Monaco Grand Prix,zero_shot,qwen/qwen3.8-27b,"The model estimates Lance Stroll’s podium probability at the 2023 Monaco Grand Prix is exactly 1.9%. This is well below the 28.4% threshold, so the decision is ""not podium.""
+
+The biggest factor pushing the probability down is Grid position (slot), where Stroll starts 14th, reducing the estimate by about 2.3 percentage points. Conversely, Team average best finish, last 5 races (3.2) pushes the probability up by about 1.0 percentage points. Team championship position before race (2) adds about 0.3 percentage points, while Driver podium rate, last 5 races (0.0) subtracts about 0.3 percentage points.
+
+For context, Stroll has never finished higher than 8th at Monaco in 5 races. Additionally, Aston Martin’s reliability was 0.87 in 2022-2023. These factors collectively shape the model's low confidence in a podium finish.",0.771,1071,212,False,1.0,,True
+35,podium_prediction,Predict Lance Stroll at the 2023 Monaco Grand Prix,zero_shot,allam-2-7b,"In the 2023 Monaco Grand Prix, the Formula 1 model estimates Lance Stroll's podium probability at 1.9%. Let's break down the main factors influencing this prediction:
+
+1. Starting position (grid slot): Starting at position 14, this negatively impacted Lance Stroll's podium chances by around 230 basis points (or 2.3%).
+2. Team's average best finish in the last 5 races: The team's average finish of 3.2 indicates a positive influence on Lance Stroll's chances by about 100 basis points (or 1.0%).
+3. Team's championship position before the race: Being in 2nd place in the team's championship standings before the race positively affected Lance Stroll's chances by around 30 basis points (or 0.3%).
+4. Driver's podium rate in the last 5 races: Lance Stroll's 0% podium rate in the last 5 races negatively impacted his chances by around 30 basis points (or 0.3%).
+
+In summary, Lance Stroll's podium probability for the Monaco Grand Prix is 1.9%. The model considers his grid position, team's recent performance, team's overall standing, and his recent podium rate. The model estimates that starting from position 14, the team's average best finish in the last 5 races, being in 2nd place in the team's championship standings before the race, and Lance Stroll's 0% podium rate in the last 5 races negatively affected his chances. However, the team's strong performance in the last 5 races positively influenced Lance Stroll's chances.",0.603,1210,393,False,1.0,,True
+36,podium_prediction,Predict Charles Leclerc at the 2024 Miami Grand Prix,zero_shot,openai/gpt-oss-120b,"Charles Leclerc’s modelled chance of finishing on the podium at the 2024 Miami Grand Prix is **56.6 percentage points**.  
+
+**What pushed the odds up:**  
+- **Grid position (slot)** = 2, up by about **48.1 percentage points**.  
+- **Team average best finish, last 5 races** = 2.8, up by about **19.6 percentage points**.  
+- **Driver podium rate, last 5 races** = 0.4, up by about **7.1 percentage points**.  
+- **Driver championship position before race** = 3, up by about **5.1 percentage points**.  
+
+**What pushed the odds down:**  
+- **Team podium rate, last 5 races** = 0.5, down by about **2.6 percentage points**.  
+- **Driver average finish, last 5 races** = 3.4, down by about **2.2 percentage points**.  
+- **Q1 gap to fastest (%)** = 0.447, down by about **1.4 percentage points**.  
+
+As a quick backdrop, Leclerc has already stood on the Miami podium once, with a best finish of 2nd there.",1.018,1067,366,False,1.0,,True
+36,podium_prediction,Predict Charles Leclerc at the 2024 Miami Grand Prix,zero_shot,qwen/qwen3.8-27b,"The model estimates Charles Leclerc has a 56.6% chance of finishing on the podium at the 2024 Miami Grand Prix. This prediction is heavily influenced by his starting position. Starting from Grid position (slot) 2 pushed the probability UP by about 48.1 percentage points. The Team average best finish, last 5 races (value 2.8) also helped, pushing the probability UP by about 19.6 percentage points.
+
+Conversely, the Team podium rate, last 5 races (value 0.5) pushed the probability DOWN by about 2.6 percentage points. Similarly, the Driver average finish, last 5 races (value 3.4) pushed the probability DOWN by about 2.2 percentage points.
+
+For context, Leclerc has previously finished 2nd at this circuit, and Ferrari’s reliability over the last two seasons was 85.2%. These factors combine to create the final estimate.",0.792,1058,207,False,1.0,,True
+36,podium_prediction,Predict Charles Leclerc at the 2024 Miami Grand Prix,zero_shot,allam-2-7b,"In the 2024 Miami Grand Prix, the Formula 1 model predicts Charles Leclerc has a 56.6% chance of finishing on the podium. Let's break down the key factors contributing to this prediction:
+
+1. Starting from position 2 on the grid had a significant impact, increasing the probability by about 48.1 percentage points. This means Charles Leclerc's starting position is crucial for his podium chances.
+2. The team's average best finish in the last 5 races (2.8) positively influenced the probability by about 19.6 points. This indicates that the team's recent performance has boosted Leclerc's podium chances.
+3. The team's podium rate in the last 5 races (0.5) had a slightly negative impact, decreasing the probability by about 2.6 points. This suggests that the team's overall podium rate might not be as strong as the driver's recent performance.
+4. Charles Leclerc's average finish in the last 5 races (3.4) had a slightly negative impact, decreasing the probability by about 2.2 points. This shows that Leclerc's recent performance is more important than his team's average finish in determining his podium chances.
+
+In simple terms, the model believes Charles Leclerc has a 56.6% chance of finishing on the podium in the 2024 Miami Grand Prix. Starting from position 2, the team's recent performance, and Leclerc's recent performance are key factors that increased his chances. However, the team's overall podium rate had a slight negative influence on his chances.",0.594,1192,370,False,1.0,,True
+37,podium_prediction,Predict Alexander Albon at the 2022 British Grand Prix,zero_shot,openai/gpt-oss-120b,"The model gave Alexander Albon a podium probability of **0.2 %** for the 2022 British Grand Prix and decided “not podium” because the estimate is far below the 28.4 % threshold.
+
+**What moved the number:**  
+- **Grid position (slot) 16** pushed the probability **down by about 0.6 percentage points**.  
+- **Team average best finish, last 5 races 13.0** pushed the probability **down by about 0.2 percentage points**.  
+- **Cars in the race 20** pushed the probability **up by about 0.0 percentage points**.  
+- **Q1 gap to fastest % 2.975** pushed the probability **up by about 0.0 percentage points**.
+
+**Background:** Albon’s best finish at Silverstone so far is 5th, and Williams had a reliability rate of roughly 77 % before this race. These facts help explain why the model’s estimate is so low.",0.855,1018,262,False,1.0,,True
+37,podium_prediction,Predict Alexander Albon at the 2022 British Grand Prix,zero_shot,qwen/qwen3.8-27b,"The model estimates Alexander Albon’s podium probability at exactly 0.2% for the 2022 British Grand Prix. This is well below the 28.4% decision threshold, so the prediction is ""not podium.""
+
+The main factors influencing this estimate are:
+1. Grid position (slot) at 16 pushed the probability DOWN by about 0.6 percentage points.
+2. Team average best finish, last 5 races at 13.0 pushed the probability DOWN by about 0.2 percentage points.
+3. Cars in the race at 20 pushed the probability UP by about 0.0 percentage points.
+4. Q1 gap to fastest (%) at 2.975 pushed the probability UP by about 0.0 percentage points.
+
+For context, Albon’s earlier record at Silverstone shows an average finish of 8.33 over 3 races. Additionally, Williams had a reliability rate of 0.774 in 2021-2022. These factors help the model assess the likelihood of a top-three finish.",0.773,1012,235,False,1.0,,True
+37,podium_prediction,Predict Alexander Albon at the 2022 British Grand Prix,zero_shot,allam-2-7b,"In the 2022 British Grand Prix, the Formula 1 race held at Silverstone, the model predicts Alexander Albon's chances of finishing on the podium to be around 0.2%.
+
+Let's break down the main factors influencing this prediction:
+
+1. Starting position (slot 16) had a negative impact on Alexander Albon's podium chances, reducing them by about 6 percentage points.
+2. His team's average best finish in the last 5 races (13.0) also had a negative impact, reducing his chances by about 2 percentage points.
+3. The number of cars in the race (20) had a neutral effect on his chances, adding about 0 percentage points.
+4. Alexander Albon's performance in Q1 (2.975) had a neutral effect on his chances, adding about 0 percentage points.
+
+In summary, these factors contributed to Alexander Albon's podium probability decreasing by a total of about 8 percentage points.",0.52,1142,226,False,1.0,6.0,False

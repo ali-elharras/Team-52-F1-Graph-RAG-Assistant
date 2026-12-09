@@ -1,0 +1,40 @@
+﻿type,question,expected,got,intent,template,passed,failed_stage,gold_first_row
+normal,What was George Russell's points total in 2023?,answer,answer,driver_performance,driver_summary,True,,"{""driver"": ""George Russell"", ""races"": 22, ""points"": 157.0, ""wins"": 0, ""podiums"": 2}"
+normal,How many career podiums does Felipe Massa have?,answer,answer,driver_performance,driver_summary,True,,"{""driver"": ""Felipe Massa"", ""races"": 271, ""points"": 1167.0, ""wins"": 11, ""podiums"": 41}"
+normal,What is Carlos Sainz's average finish at Monaco?,answer,answer,driver_performance,driver_circuit_record,True,,"{""driver"": ""Carlos Sainz"", ""circuits"": [""Circuit de Monaco""], ""races"": 9, ""average_finish"": 6.11, ""best_finish"": 2, ""wins"": 0, ""podiums"": 3}"
+normal,How many points did Red Bull score in 2021?,answer,answer,constructor_performance,constructor_summary,True,,"{""constructor"": ""Red Bull"", ""races"": 22, ""points"": 578.5, ""wins"": 11, ""podium_finishes"": 23}"
+normal,How reliable was McLaren between 2015 and 2018?,answer,answer,constructor_performance,constructor_reliability,True,,"{""constructor"": ""McLaren"", ""entries"": 162, ""classified"": 109, ""reliability"": 0.673}"
+normal,Which drivers scored points for Ferrari in 2019?,answer,answer,constructor_performance,constructor_drivers,True,,"{""driver"": ""Charles Leclerc"", ""races"": 21, ""points"": 264.0}"
+normal,Compare Fernando Alonso and Esteban Ocon as teammates,answer,answer,head_to_head,h2h_finish,True,,"{""constructor"": ""Alpine F1 Team"", ""driver_a"": ""Fernando Alonso"", ""driver_b"": ""Esteban Ocon"", ""shared_races"": 44, ""driver_a_ahead"": 21, ""driver_b_ahead"": 23}"
+normal,Head to head qualifying between Pierre Gasly and Yuki Tsunoda,answer,answer,head_to_head,h2h_qualifying,True,,"{""driver_a"": ""Pierre Gasly"", ""driver_b"": ""Yuki Tsunoda"", ""shared_qualifyings"": 44, ""driver_a_ahead"": 34, ""driver_b_ahead"": 10}"
+normal,Who won the 2008 Brazilian Grand Prix?,answer,answer,race_circuit_facts,race_podium,True,,"{""season"": 2008, ""race"": ""Brazilian Grand Prix"", ""position"": 1, ""driver"": ""Felipe Massa"", ""constructor"": ""Ferrari"", ""grid"": 1}"
+normal,In which country is the Suzuka circuit?,answer,answer,race_circuit_facts,circuit_info,True,,"{""circuit"": ""Suzuka Circuit"", ""location"": ""Suzuka"", ""country"": ""Japan"", ""races_held"": 34, ""first_season"": 1987, ""last_season"": 2024}"
+normal,Who has the most wins at Spa?,answer,answer,race_circuit_facts,circuit_most_wins,True,,"{""driver"": ""Michael Schumacher"", ""wins"": 6}"
+normal,Who took pole at the 2019 Austrian Grand Prix?,answer,answer,qualifying_grid,pole_at_race,True,,"{""season"": 2019, ""race"": ""Austrian Grand Prix"", ""driver_on_pole_slot"": ""Charles Leclerc"", ""finished"": 2, ""qualifying_position"": 1}"
+normal,Who gained the most places at the 2022 British Grand Prix?,answer,answer,qualifying_grid,grid_gains,True,,"{""driver"": ""Mick Schumacher"", ""season"": 2022, ""race"": ""British Grand Prix"", ""grid"": 19, ""finish"": 8, ""places_gained"": 11}"
+normal,How many pole positions did Charles Leclerc get in 2022?,answer,answer,qualifying_grid,pole_count,True,,"{""driver"": ""Charles Leclerc"", ""pole_starts"": 9}"
+normal,Fastest pit stop at the 2022 Italian Grand Prix,answer,answer,pit_stops,fastest_pit_stops,True,,"{""race"": ""Italian Grand Prix"", ""driver"": ""Sergio Pérez"", ""lap"": 42, ""stop_number"": 2, ""duration_seconds"": ""23.299""}"
+normal,How many pit stops did Lando Norris make at the 2023 Dutch Grand Prix?,answer,answer,pit_stops,driver_pit_stops,True,,"{""race"": ""Dutch Grand Prix"", ""driver"": ""Lando Norris"", ""stop_number"": 1, ""lap"": 3, ""duration_seconds"": ""20.170""}"
+normal,Who collected the most points in 2008?,answer,answer,season_history,driver_points_leaders,True,,"{""driver"": ""Lewis Hamilton"", ""points"": 98.0, ""wins"": 5}"
+normal,What was the race calendar in 2023?,answer,answer,season_history,season_calendar,True,,"{""round"": 1, ""race"": ""Bahrain Grand Prix"", ""circuit"": ""Bahrain International Circuit"", ""date"": ""2023-03-05""}"
+normal,Most common retirement reasons at Interlagos,answer,answer,data_insights,retirement_reasons,True,,"{""reason"": ""Engine"", ""entries"": 48}"
+normal,How often does the pole sitter win at Monza?,answer,answer,data_insights,pole_to_win,True,,"{""pole_starts"": 76, ""wins_from_pole"": 25, ""share_won"": 0.329}"
+follow_up,How many points did Max Verstappen score in 2021? | And in 2022?,answer,answer,driver_performance,driver_summary,True,,"{""driver"": ""Max Verstappen"", ""races"": 22, ""points"": 433.0, ""wins"": 15, ""podiums"": 17}"
+follow_up,How many podiums did Charles Leclerc get in 2022? | What about Sainz?,answer,answer,driver_performance,driver_summary,True,,"{""driver"": ""Carlos Sainz"", ""races"": 22, ""points"": 228.0, ""wins"": 1, ""podiums"": 9}"
+follow_up,How many points did Lando Norris score in 2020? | 2023?,answer,answer,driver_performance,driver_summary,True,,"{""driver"": ""Lando Norris"", ""races"": 22, ""points"": 184.0, ""wins"": 0, ""podiums"": 7}"
+follow_up,How many wins did Lewis Hamilton have in 2018? | How many points did he score in 2019?,answer,rephrase,,,False,intent,"{""driver"": ""Lewis Hamilton"", ""races"": 21, ""points"": 413.0, ""wins"": 11, ""podiums"": 17}"
+follow_up,Who won the 2021 Monaco Grand Prix? | And in 2019?,answer,answer,race_circuit_facts,race_podium,True,,"{""season"": 2019, ""race"": ""Monaco Grand Prix"", ""position"": 1, ""driver"": ""Lewis Hamilton"", ""constructor"": ""Mercedes"", ""grid"": 1}"
+follow_up,How reliable was Ferrari between 2014 and 2021? | What about Mercedes?,answer,answer,constructor_performance,constructor_reliability,True,,"{""constructor"": ""Mercedes"", ""entries"": 320, ""classified"": 298, ""reliability"": 0.931}"
+ambiguous,How many career podiums does Schumacher have?,clarify,clarify,driver_performance,,True,,
+ambiguous,How many points did Verstappen score?,clarify,clarify,driver_performance,,True,,
+ambiguous,How many wins does Hill have?,clarify,answer,constructor_performance,constructor_summary,False,entity,
+ambiguous,How many career podiums does Schumacher have? | Michael,answer,answer,driver_performance,driver_summary,True,,"{""driver"": ""Michael Schumacher"", ""races"": 308, ""points"": 1566.0, ""wins"": 91, ""podiums"": 155}"
+missing,Who won the Italian Grand Prix?,clarify,clarify,race_circuit_facts,race_podium,True,,
+out_of_scope,What is the price of a Ferrari road car?,refusal,rephrase,,,False,intent,
+out_of_scope,Can you help me cook dinner?,refusal,rephrase,,,False,intent,
+out_of_scope,Which tyres did Red Bull use in Bahrain?,refusal,refusal,out_of_scope,,True,,
+out_of_scope,Who will win the 2032 title?,refusal,refusal,out_of_scope,,True,,
+empty,Who won the 2020 French Grand Prix?,no_data,rephrase,,,False,intent,
+empty,Fastest pit stop at the 2005 British Grand Prix,no_data,no_data,pit_stops,fastest_pit_stops,True,,
+empty,How many points did Michael Schumacher score in 2020?,no_data,no_data,driver_performance,driver_summary,True,,
+prediction,Predict Oscar Piastri at the 2024 Hungarian Grand Prix,prediction,prediction,podium_prediction,,True,,

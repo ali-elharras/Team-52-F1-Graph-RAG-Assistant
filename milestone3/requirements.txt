@@ -1,0 +1,15 @@
+streamlit==1.61.1
+neo4j==6.4.1
+scikit-learn==1.9.0
+shap==0.52.0
+lime==0.2.0.1
+sentence-transformers==6.3.0
+torch==2.15.0
+groq==0.37.1
+networkx==3.7
+matplotlib==3.11.1
+numpy==2.5.1
+pandas==3.0.5
+joblib==1.5.3
+reportlab==5.0.1
+certifi

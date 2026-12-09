@@ -1,0 +1,363 @@
+[
+ {
+  "intent": "driver_performance",
+  "question": "How many points did Lewis Hamilton score in 2019?",
+  "template": "driver_summary",
+  "check_fields": [
+   "driver",
+   "points"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "driver_performance",
+  "question": "How many podiums did Charles Leclerc get in 2022?",
+  "template": "driver_summary",
+  "check_fields": [
+   "driver",
+   "podiums"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "driver_performance",
+  "question": "What is Fernando Alonso's average finish at Monza?",
+  "template": "driver_circuit_record",
+  "check_fields": [
+   "average_finish"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "driver_performance",
+  "question": "Show Sebastian Vettel's best seasons season by season",
+  "template": "driver_season_breakdown",
+  "check_fields": [
+   "season",
+   "points"
+  ],
+  "check_rows": 3
+ },
+ {
+  "intent": "constructor_performance",
+  "question": "How many points did Ferrari score in 2018?",
+  "template": "constructor_summary",
+  "check_fields": [
+   "constructor",
+   "points"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "constructor_performance",
+  "question": "How reliable was Williams between 2014 and 2021?",
+  "template": "constructor_reliability",
+  "check_fields": [
+   "constructor",
+   "reliability"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "constructor_performance",
+  "question": "Which drivers scored points for McLaren in 2007?",
+  "template": "constructor_drivers",
+  "check_fields": [
+   "driver",
+   "points"
+  ],
+  "check_rows": 3
+ },
+ {
+  "intent": "constructor_performance",
+  "question": "What were Williams's best seasons season by season?",
+  "template": "constructor_by_season",
+  "check_fields": [
+   "season",
+   "points"
+  ],
+  "check_rows": 3
+ },
+ {
+  "intent": "head_to_head",
+  "question": "Who finished ahead more often, Lando Norris or Daniel Ricciardo at McLaren?",
+  "template": "h2h_finish",
+  "check_fields": [
+   "driver_a",
+   "driver_b",
+   "driver_a_ahead",
+   "driver_b_ahead"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "head_to_head",
+  "question": "Who scored more points as teammates, Lewis Hamilton or George Russell?",
+  "template": "h2h_points",
+  "check_fields": [
+   "driver_a",
+   "driver_b",
+   "driver_a_points",
+   "driver_b_points"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "head_to_head",
+  "question": "Compare wins and podiums of Lewis Hamilton and Valtteri Bottas as teammates",
+  "template": "h2h_podiums",
+  "check_fields": [
+   "driver_a_wins",
+   "driver_b_wins",
+   "driver_a_podiums",
+   "driver_b_podiums"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "head_to_head",
+  "question": "Who out-qualified whom, Charles Leclerc or Carlos Sainz?",
+  "template": "h2h_qualifying",
+  "check_fields": [
+   "driver_a_ahead",
+   "driver_b_ahead"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "race_circuit_facts",
+  "question": "Who won the 2019 German Grand Prix?",
+  "template": "race_podium",
+  "check_fields": [
+   "driver"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "race_circuit_facts",
+  "question": "Where is the Monza circuit located?",
+  "template": "circuit_info",
+  "check_fields": [
+   "location",
+   "country"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "race_circuit_facts",
+  "question": "Who has the most wins at Silverstone?",
+  "template": "circuit_most_wins",
+  "check_fields": [
+   "driver",
+   "wins"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "race_circuit_facts",
+  "question": "Show the full results of the 2021 Abu Dhabi Grand Prix",
+  "template": "race_results",
+  "check_fields": [
+   "driver"
+  ],
+  "check_rows": 10
+ },
+ {
+  "intent": "qualifying_grid",
+  "question": "Who started on pole at the 2021 French Grand Prix?",
+  "template": "pole_at_race",
+  "check_fields": [
+   "driver_on_pole_slot"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "qualifying_grid",
+  "question": "Who had the most pole positions in 2016?",
+  "template": "pole_count",
+  "check_fields": [
+   "driver",
+   "pole_starts"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "qualifying_grid",
+  "question": "Which driver gained the most places from the grid at Monza in 2021?",
+  "template": "grid_gains",
+  "check_fields": [
+   "driver",
+   "places_gained"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "qualifying_grid",
+  "question": "How many Q3 appearances did Lando Norris make in 2022?",
+  "template": "q3_appearances",
+  "check_fields": [
+   "q3_appearances"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "pit_stops",
+  "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+  "template": "fastest_pit_stops",
+  "check_fields": [
+   "driver",
+   "duration_seconds"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "pit_stops",
+  "question": "How many pit stops did Max Verstappen make at the 2021 Dutch Grand Prix?",
+  "template": "driver_pit_stops",
+  "check_fields": [
+   "lap"
+  ],
+  "check_rows": 10
+ },
+ {
+  "intent": "pit_stops",
+  "question": "What was the average number of stops per driver at Monaco in 2019?",
+  "template": "average_stops",
+  "check_fields": [
+   "average_stops_per_driver"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "pit_stops",
+  "question": "Who made the most pit stops at the 2021 Hungarian Grand Prix?",
+  "template": "most_stops",
+  "check_fields": [
+   "driver",
+   "stops"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "season_history",
+  "question": "Who scored the most points in 2010?",
+  "template": "driver_points_leaders",
+  "check_fields": [
+   "driver",
+   "points"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "season_history",
+  "question": "Which drivers changed teams between 2020 and 2021?",
+  "template": "team_changes",
+  "check_fields": [
+   "driver"
+  ],
+  "check_rows": 3
+ },
+ {
+  "intent": "season_history",
+  "question": "How many drivers raced in 1989?",
+  "template": "season_counts",
+  "check_fields": [
+   "drivers"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "season_history",
+  "question": "Which constructor scored the most points in 1998?",
+  "template": "constructor_points_leaders",
+  "check_fields": [
+   "constructor",
+   "points"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "data_insights",
+  "question": "Which circuits convert a front row start into a podium most often between 2014 and 2024?",
+  "template": "front_row_conversion",
+  "check_fields": [
+   "circuit",
+   "conversion"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "data_insights",
+  "question": "Does Lewis Hamilton get more podiums at his home race?",
+  "template": "home_record",
+  "check_fields": [
+   "podium_rate"
+  ],
+  "check_rows": 2
+ },
+ {
+  "intent": "data_insights",
+  "question": "Which constructors had the most mechanical retirements between 2014 and 2021?",
+  "template": "mechanical_retirement_counts",
+  "check_fields": [
+   "constructor",
+   "mechanical_retirements"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "data_insights",
+  "question": "How often does the pole sitter win at Monaco?",
+  "template": "pole_to_win",
+  "check_fields": [
+   "wins_from_pole",
+   "pole_starts"
+  ],
+  "check_rows": 1
+ },
+ {
+  "intent": "podium_prediction",
+  "question": "Predict Max Verstappen at the 2022 Belgian Grand Prix",
+  "template": null
+ },
+ {
+  "intent": "podium_prediction",
+  "question": "Predict Lando Norris at the 2024 Abu Dhabi Grand Prix",
+  "template": null
+ },
+ {
+  "intent": "podium_prediction",
+  "question": "Predict Lance Stroll at the 2023 Monaco Grand Prix",
+  "template": null
+ },
+ {
+  "intent": "podium_prediction",
+  "question": "Predict Charles Leclerc at the 2024 Miami Grand Prix",
+  "template": null
+ },
+ {
+  "intent": "podium_prediction",
+  "question": "Predict Alexander Albon at the 2022 British Grand Prix",
+  "template": null
+ },
+ {
+  "intent": "out_of_scope",
+  "question": "What is the weather in Cairo today?",
+  "template": null
+ },
+ {
+  "intent": "out_of_scope",
+  "question": "What is Lewis Hamilton's salary?",
+  "template": null
+ },
+ {
+  "intent": "out_of_scope",
+  "question": "Which tyre compound did Max Verstappen use at Monza?",
+  "template": null
+ },
+ {
+  "intent": "out_of_scope",
+  "question": "Who will win the 2030 championship?",
+  "template": null
+ }
+]

@@ -1,0 +1,16 @@
+,min_all,max_all,min_2003,max_2003,median
+grid_pos,1.0,34.0,1.0,24.0,11.0
+q1_gap_pct,0.0,44.7821,0.0,44.7821,1.2227
+grid_penalty,-9.0,23.0,-8.0,23.0,0.0
+has_quali,0.0,1.0,0.0,1.0,1.0
+drv_podium_rate_last5,0.0,1.0,0.0,1.0,0.0
+drv_avg_finish_last5,1.0,31.0,1.0,24.0,11.2
+drv_races_before,0.0,401.0,0.0,401.0,82.0
+drv_career_podium_rate,0.0,1.0,0.0,1.0,0.0486
+con_podium_rate_last5,0.0,1.0,0.0,1.0,0.0
+con_best_finish_last5,1.0,26.0,1.0,20.6,8.6
+con_mech_dnf_rate_last10,0.0,1.0,0.0,1.0,0.1
+drv_champ_pos_before,1.0,102.0,1.0,27.0,11.0
+drv_season_wins_before,0.0,18.0,0.0,18.0,0.0
+con_champ_pos_before,1.0,20.0,1.0,12.0,6.0
+field_size,6.0,34.0,6.0,24.0,20.0

@@ -1,0 +1,4 @@
+model,style,answers,correctness,faithfulness,out_of_scope_refusal,explanation_fidelity,causal_language,mean_latency_s,mean_input_tokens,mean_output_tokens
+allam-2-7b,zero_shot,5,,0.8,,0.867,0.0,0.639,1185.6,338.4
+openai/gpt-oss-120b,zero_shot,5,,1.0,,1.0,0.0,1.254,1057.4,347.6
+qwen/qwen3.8-27b,zero_shot,5,,1.0,,1.0,0.0,1.556,1255.4,213.6

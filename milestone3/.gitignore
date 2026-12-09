@@ -1,0 +1,6 @@
+secrets.env
+groq_key.txt
+__pycache__/
+*.pyc
+logs/
+.streamlit/secrets.toml

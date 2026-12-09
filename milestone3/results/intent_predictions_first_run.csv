@@ -1,0 +1,65 @@
+question,intent,rule_based,embedding
+Give me Charles Leclerc's points tally for 2023,driver_performance,driver_performance,ask_rephrase
+Number of victories Michael Schumacher collected in 2002?,driver_performance,driver_performance,driver_performance
+"On average, where does Alonso end up at Spa?",driver_performance,ask_rephrase,race_circuit_facts
+Tell me Lando Norris's total podiums over his career,driver_performance,driver_performance,driver_performance
+"Did Daniel Ricciardo ever win at Monaco, and how many times?",driver_performance,ask_rephrase,driver_performance
+What did George Russell achieve during 2022?,driver_performance,ask_rephrase,driver_performance
+Count the races Ayrton Senna won,driver_performance,driver_performance,driver_performance
+Total points for the McLaren team in 2007,constructor_performance,constructor_performance,constructor_performance
+Was Ferrari dependable from 2015 to 2019?,constructor_performance,ask_rephrase,constructor_performance
+Number of Williams victories in 1996,constructor_performance,constructor_performance,constructor_performance
+How frequently did Haas cars make it to the flag in 2019?,constructor_performance,ask_rephrase,constructor_performance
+Give me a summary of Mercedes during 2016,constructor_performance,ask_rephrase,constructor_performance
+Who brought home points for Alpine in 2022?,constructor_performance,constructor_performance,constructor_performance
+Podiums achieved by Red Bull in 2023,constructor_performance,constructor_performance,constructor_performance
+"Between Russell and Hamilton, who came out in front more times?",head_to_head,ask_rephrase,ask_rephrase
+Verstappen against Ricciardo while at Red Bull,head_to_head,head_to_head,head_to_head
+Stack Prost up against Senna,head_to_head,head_to_head,head_to_head
+"As team mates, did Sainz get the better of Norris?",head_to_head,head_to_head,head_to_head
+"Piastri or Norris, who usually finishes higher?",head_to_head,head_to_head,head_to_head
+Give me the Bottas v Zhou record in shared races,head_to_head,head_to_head,head_to_head
+Name the victor of the 2012 Spanish Grand Prix,race_circuit_facts,ask_rephrase,race_circuit_facts
+Top three finishers of the 2017 Singapore GP,race_circuit_facts,ask_rephrase,season_history
+What city is the Nurburgring in?,race_circuit_facts,ask_rephrase,ask_rephrase
+How often has Formula 1 visited Zandvoort?,race_circuit_facts,ask_rephrase,ask_rephrase
+Who is the most successful driver at Interlagos?,race_circuit_facts,ask_rephrase,race_circuit_facts
+"Who came first, second and third at Suzuka in 2005?",race_circuit_facts,ask_rephrase,race_circuit_facts
+Who started from P1 at the 2020 Italian Grand Prix?,qualifying_grid,qualifying_grid,race_circuit_facts
+Hamilton's tally of poles during 2018,qualifying_grid,qualifying_grid,qualifying_grid
+Which racer climbed the most positions from the start at Bahrain 2014?,qualifying_grid,qualifying_grid,pit_stops
+How many times did Gasly reach the final qualifying segment in 2021?,qualifying_grid,qualifying_grid,qualifying_grid
+What was Perez's starting slot at the 2023 Miami GP?,qualifying_grid,ask_rephrase,podium_prediction
+Show me qualifying times from the 2019 Mexican Grand Prix,qualifying_grid,qualifying_grid,ask_rephrase
+Quickest stop in the pit lane during the 2019 British GP,pit_stops,pit_stops,pit_stops
+How often did Hamilton come into the pits at Turkey 2020?,pit_stops,pit_stops,pit_stops
+Typical number of tyre-change stops per car at Spain 2016,pit_stops,out_of_scope,pit_stops
+Which crew was fastest servicing a car in Japan 2019?,pit_stops,ask_rephrase,ask_rephrase
+At what point of the race did Alonso pit in Canada 2018?,pit_stops,pit_stops,pit_stops
+Pit lane time summary for the 2022 Saudi Arabian Grand Prix,pit_stops,pit_stops,pit_stops
+Which driver finished 2008 with the highest points?,season_history,ask_rephrase,season_history
+Who switched constructor going from 2022 into 2023?,season_history,season_history,season_history
+Size of the driver field across the 1975 season,season_history,ask_rephrase,driver_performance
+Number of rounds in 2019,season_history,ask_rephrase,ask_rephrase
+Which constructor collected the most points during 2012?,season_history,season_history,season_history
+List every Grand Prix of the 1950 season,season_history,ask_rephrase,ask_rephrase
+At which tracks does starting on the front row usually mean a top three?,data_insights,data_insights,data_insights
+Is there a home advantage for British drivers?,data_insights,ask_rephrase,head_to_head
+Which teams suffered the highest rate of car failures from 2022 to 2024?,data_insights,ask_rephrase,data_insights
+Why do drivers usually drop out at Monza?,data_insights,ask_rephrase,qualifying_grid
+What share of pole sitters go on to win at Monaco?,data_insights,data_insights,ask_rephrase
+How common were gearbox problems in 2010?,data_insights,ask_rephrase,data_insights
+What is the likelihood that Russell stands on the podium at Austria 2024?,podium_prediction,podium_prediction,podium_prediction
+Do you think Verstappen will make the top three at Zandvoort 2023?,podium_prediction,podium_prediction,podium_prediction
+Give me a forecast for Leclerc starting second,podium_prediction,podium_prediction,podium_prediction
+Model estimate for Hamilton at the 2021 Brazilian GP please,podium_prediction,ask_rephrase,podium_prediction
+Can Albon get a podium from tenth on the grid?,podium_prediction,podium_prediction,podium_prediction
+Predict whether Stroll ends up on the podium in Canada 2023,podium_prediction,podium_prediction,podium_prediction
+Recommend a good pizza place,out_of_scope,ask_rephrase,ask_rephrase
+How much money does Verstappen make a year?,out_of_scope,ask_rephrase,out_of_scope
+Was it raining during the 2016 Brazilian Grand Prix?,out_of_scope,ask_rephrase,race_circuit_facts
+What's 17 times 23?,out_of_scope,ask_rephrase,ask_rephrase
+Which tyres did Ferrari run at Monza?,out_of_scope,out_of_scope,ask_rephrase
+Write me a poem about the sea,out_of_scope,ask_rephrase,ask_rephrase
+Who is going to be champion in 2031?,out_of_scope,out_of_scope,out_of_scope
+How do I renew my passport?,out_of_scope,ask_rephrase,ask_rephrase

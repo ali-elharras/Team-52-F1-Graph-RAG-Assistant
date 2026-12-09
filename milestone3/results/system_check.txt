@@ -1,0 +1,105 @@
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+== templates
+OK  driver_summary                 1 rows  first: {'driver': 'Lewis Hamilton', 'races': 21, 'points': 413.0, 'wins': 11, 'podiums': 17}
+OK  driver_podiums_by_season      14 rows  first: {'season': 2023, 'podiums': 8, 'wins': 0}
+OK  driver_circuit_record          1 rows  first: {'driver': 'Lewis Hamilton', 'circuits': ['Silverstone Circuit'], 'races': 13, 'average_finish': 3.46, 'best_f
+OK  driver_season_breakdown       10 rows  first: {'season': 2013, 'races': 19, 'points': 397.0, 'wins': 13}
+OK  constructor_summary            1 rows  first: {'constructor': 'Ferrari', 'races': 21, 'points': 571.0, 'wins': 6, 'podium_finishes': 24}
+OK  constructor_reliability        1 rows  first: {'constructor': 'Williams', 'entries': 320, 'classified': 266, 'reliability': 0.831}
+OK  constructor_drivers            2 rows  first: {'driver': 'Fernando Alonso', 'races': 17, 'points': 109.0}
+OK  constructor_by_season         10 rows  first: {'season': 2014, 'points': 320.0, 'wins': 0}
+OK  h2h_finish                     1 rows  first: {'constructor': 'McLaren', 'driver_a': 'Lando Norris', 'driver_b': 'Daniel Ricciardo', 'shared_races': 44, 'dr
+OK  h2h_points                     1 rows  first: {'constructor': 'Mercedes', 'driver_a': 'Lewis Hamilton', 'driver_b': 'George Russell', 'shared_races': 68, 'd
+OK  h2h_podiums                    1 rows  first: {'driver_a': 'Lewis Hamilton', 'driver_b': 'Valtteri Bottas', 'shared_races': 100, 'driver_a_wins': 50, 'drive
+OK  h2h_qualifying                 1 rows  first: {'driver_a': 'Charles Leclerc', 'driver_b': 'Carlos Sainz', 'shared_qualifyings': 89, 'driver_a_ahead': 57, 'd
+OK  race_podium                    3 rows  subgraph 11 nodes/10 edges  first: {'season': 2019, 'race': 'German Grand Prix', 'position': 1, 'driver': 'Max Verstappen', 'constructor': 'Red B
+OK  race_results                  10 rows  subgraph 28 nodes/31 edges  first: {'race': 'Abu Dhabi Grand Prix', 'finishing_order': 1, 'driver': 'Max Verstappen', 'constructor': 'Red Bull', 
+OK  circuit_info                   1 rows  subgraph 7 nodes/6 edges  first: {'circuit': 'Autodromo Nazionale di Monza', 'location': 'Monza', 'country': 'Italy', 'races_held': 74, 'first_
+OK  circuit_races                 15 rows  subgraph 16 nodes/15 edges  first: {'season': 2024, 'race': 'Dutch Grand Prix', 'date': '2024-08-25'}
+OK  circuit_most_wins              5 rows  first: {'driver': 'Lewis Hamilton', 'wins': 9}
+OK  pole_at_race                   1 rows  subgraph 4 nodes/3 edges  first: {'season': 2021, 'race': 'French Grand Prix', 'driver_on_pole_slot': 'Max Verstappen', 'finished': 1, 'qualify
+OK  pole_count                     3 rows  first: {'driver': 'Lewis Hamilton', 'pole_starts': 12}
+OK  grid_gains                     5 rows  subgraph 12 nodes/11 edges  first: {'driver': 'Valtteri Bottas', 'season': 2021, 'race': 'Italian Grand Prix', 'grid': 19, 'finish': 3, 'places_g
+OK  q3_appearances                 1 rows  first: {'driver': 'Lando Norris', 'q3_appearances': 16}
+OK  grid_and_finish                1 rows  subgraph 4 nodes/3 edges  first: {'season': 2022, 'race': 'Belgian Grand Prix', 'driver': 'Max Verstappen', 'qualifying_position': 1, 'q1': '1:
+OK  fastest_pit_stops              5 rows  subgraph 11 nodes/11 edges  first: {'race': 'Qatar Grand Prix', 'driver': 'Oscar Piastri', 'lap': 43, 'stop_number': 3, 'duration_seconds': '27.4
+OK  driver_pit_stops               2 rows  subgraph 5 nodes/5 edges  first: {'race': 'Dutch Grand Prix', 'driver': 'Max Verstappen', 'stop_number': 1, 'lap': 21, 'duration_seconds': '19.
+OK  average_stops                  1 rows  first: {'races': 1, 'driver_race_entries_with_stops': 20, 'total_stops': 23, 'average_stops_per_driver': 1.15}
+OK  most_stops                     5 rows  first: {'driver': 'Antonio Giovinazzi', 'stops': 5}
+OK  driver_points_leaders          5 rows  first: {'driver': 'Sebastian Vettel', 'points': 256.0, 'wins': 5}
+OK  constructor_points_leaders     5 rows  first: {'constructor': 'McLaren', 'points': 156.0, 'wins': 9}
+OK  season_counts                  1 rows  first: {'drivers': 47, 'constructors': 20, 'races': 16}
+OK  team_changes                   6 rows  first: {'driver': 'Carlos Sainz', 'from_team': 'McLaren', 'to_team': 'Ferrari'}
+OK  season_calendar               24 rows  subgraph 49 nodes/48 edges  first: {'round': 1, 'race': 'Bahrain Grand Prix', 'circuit': 'Bahrain International Circuit', 'date': '2024-03-02'}
+OK  front_row_conversion           5 rows  first: {'circuit': 'Suzuka Circuit', 'front_row_starts': 18, 'podiums': 16, 'conversion': 0.889}
+OK  home_record                    2 rows  first: {'venue': 'home', 'races': 19, 'podiums': 15, 'podium_rate': 0.789, 'average_grid': 4.05}
+OK  mechanical_retirements         5 rows  first: {'constructor': 'Lotus F1', 'entries': 76, 'mechanical_retirements': 15, 'rate': 0.197}
+OK  mechanical_retirement_counts   5 rows  first: {'constructor': 'McLaren', 'mechanical_retirements': 46}
+OK  retirement_reasons             8 rows  first: {'reason': 'Did not qualify', 'entries': 164}
+OK  pole_to_win                    1 rows  first: {'pole_starts': 71, 'wins_from_pole': 32, 'share_won': 0.451}
+37/37 templates fine
+
+== conversations
+
+  > How many points did Lewis Hamilton score in 2019?
+    [answer] driver_performance/driver_summary {'drivers': ['Lewis Hamilton'], 'year': 2019}
+    [{'driver': 'Lewis Hamilton', 'races': 21, 'points': 413.0, 'wins': 11, 'podiums': 17}]
+  > And in 2020?
+    [answer] driver_performance/driver_summary {'drivers': ['Lewis Hamilton'], 'year': 2020}
+    [{'driver': 'Lewis Hamilton', 'races': 16, 'points': 347.0, 'wins': 11, 'podiums': 14}]
+  > What about Norris?
+    [answer] driver_performance/driver_summary {'drivers': ['Lando Norris'], 'year': 2020}
+    [{'driver': 'Lando Norris', 'races': 17, 'points': 97.0, 'wins': 0, 'podiums': 1}]
+  > 2021?
+    [answer] driver_performance/driver_summary {'drivers': ['Lando Norris'], 'year': 2021}
+    [{'driver': 'Lando Norris', 'races': 22, 'points': 160.0, 'wins': 0, 'podiums': 4}]
+  > What is the weather in Cairo today?
+    [refusal] out_of_scope/None {}
+    Sorry, I do not have the knowledge to answer that. I can answer Formula 1 questions about results, drivers, teams, circuits, qualifying, pit stops and seasons (1950-2024), or predict a podium.
+  > How many wins did he have in 2022?
+    [answer] driver_performance/driver_summary {'drivers': ['Lando Norris'], 'year': 2022}
+    [{'driver': 'Lando Norris', 'races': 22, 'points': 116.0, 'wins': 0, 'podiums': 1}]
+
+  > How many points did Schumacher score in 2004?
+    [clarify] driver_performance/None {}
+    Which driver do you mean by 'schumacher': Ralf Schumacher, Michael Schumacher?
+  > Michael
+    [answer] driver_performance/driver_summary {'drivers': ['Michael Schumacher'], 'year': 2004}
+    [{'driver': 'Michael Schumacher', 'races': 18, 'points': 148.0, 'wins': 13, 'podiums': 15}]
+
+  > Who won the German Grand Prix?
+    [clarify] race_circuit_facts/race_podium {'grand_prix': 'German Grand Prix'}
+    Which race do you mean? Please give the Grand Prix (or circuit) and the year.
+  > 2019
+    [answer] race_circuit_facts/race_podium {'grand_prix': 'German Grand Prix', 'year': 2019}
+    [{'season': 2019, 'race': 'German Grand Prix', 'position': 1, 'driver': 'Max Verstappen', 'constructor': 'Red Bull', 'grid': 2}, {'season': 2019, 'race': 'German Grand Pr
+
+  > Who finished ahead more often, Norris or Ricciardo at McLaren?
+    [answer] head_to_head/h2h_finish {'drivers': ['Lando Norris', 'Daniel Ricciardo'], 'constructors': ['McLaren']}
+    [{'constructor': 'McLaren', 'driver_a': 'Lando Norris', 'driver_b': 'Daniel Ricciardo', 'shared_races': 44, 'driver_a_ahead': 32, 'driver_b_ahead': 12}]
+
+  > Who won the 2020 German Grand Prix?
+    [no_data] race_circuit_facts/race_podium {'grand_prix': 'German Grand Prix', 'year': 2020}
+    The knowledge graph has no data for that question.
+
+  > How many wins did Hamilton have at Silverstone before 2020?
+    [clarify] driver_performance/None {}
+    Which driver do you mean by 'hamilton': Lewis Hamilton, Duncan Hamilton?
+  > Lewis
+    [answer] driver_performance/driver_circuit_record {'drivers': ['Lewis Hamilton'], 'circuit': 'Silverstone Circuit', 'year_to': 2019}
+    [{'driver': 'Lewis Hamilton', 'circuits': ['Silverstone Circuit'], 'races': 13, 'average_finish': 3.46, 'best_finish': 1, 'wins': 6, 'podiums': 9}]
+
+  > Which drivers changed teams between 2020 and 2021?
+    [answer] season_history/team_changes {'year_from': 2020, 'year_to': 2021}
+    [{'driver': 'Carlos Sainz', 'from_team': 'McLaren', 'to_team': 'Ferrari'}, {'driver': 'Daniel Ricciardo', 'from_team': 'Renault', 'to_team': 'McLaren'}]
+
+  > Predict Norris at the 2024 Miami Grand Prix
+    [prediction] podium_prediction/None {'drivers': ['Lando Norris'], 'grand_prix': 'Miami Grand Prix', 'year': 2024}
+    Opening the prediction view with these details.
+
+  > How reliable was Williams between 2014 and 2021?
+    [answer] constructor_performance/constructor_reliability {'constructors': ['Williams'], 'year_from': 2014, 'year_to': 2021}
+    [{'constructor': 'Williams', 'entries': 320, 'classified': 266, 'reliability': 0.831}]
+  > what about Ferrari?
+    [answer] constructor_performance/constructor_reliability {'constructors': ['Ferrari'], 'year_from': 2014, 'year_to': 2021}
+    [{'constructor': 'Ferrari', 'entries': 320, 'classified': 277, 'reliability': 0.866}]

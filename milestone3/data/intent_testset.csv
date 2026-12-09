@@ -1,0 +1,62 @@
+question,intent
+"What was Oscar Piastri's points total in 2024?",driver_performance
+"Wins for Nigel Mansell in 1992?",driver_performance
+"How has Ocon usually finished at Monza?",driver_performance
+"Total career podiums for Felipe Massa",driver_performance
+"Did Kimi Raikkonen ever win in Monaco?",driver_performance
+"Summarise Carlos Sainz's 2024",driver_performance
+"How many points did Renault collect in 2006?",constructor_performance
+"How reliable was McLaren from 2017 to 2020?",constructor_performance
+"Count Ferrari's wins in 2022",constructor_performance
+"Did Racing Point cars usually finish in 2019?",constructor_performance
+"Which drivers earned points for Force India in 2016?",constructor_performance
+"What was Tyrrell's best season?",constructor_performance
+"Who beat whom more often, Alonso or Massa, at Ferrari?",head_to_head
+"Compare Gasly with Ocon as team mates",head_to_head
+"Verstappen vs Sainz at Toro Rosso",head_to_head
+"Which scored more points together at McLaren, Hamilton or Button?",head_to_head
+"Head to head qualifying record of Magnussen and Hulkenberg",head_to_head
+"Did Schumacher or Barrichello finish ahead more at Ferrari?",head_to_head
+"Who was the winner of the 2005 San Marino Grand Prix?",race_circuit_facts
+"Podium of the 2022 British Grand Prix",race_circuit_facts
+"Which country hosts the Suzuka circuit?",race_circuit_facts
+"How many Grands Prix has Silverstone staged?",race_circuit_facts
+"Who has won most often at Monza?",race_circuit_facts
+"Show the full results of the 2021 Abu Dhabi Grand Prix",race_circuit_facts
+"Who had pole at the 2018 Australian Grand Prix?",qualifying_grid
+"How many poles did Vettel take in 2011?",qualifying_grid
+"Who gained the most positions at the 2020 Turkish Grand Prix?",qualifying_grid
+"Q3 appearances for Alonso in 2023",qualifying_grid
+"Where did Hamilton start the 2021 Sao Paulo Grand Prix?",qualifying_grid
+"Which drivers had the most pole positions between 2000 and 2006?",qualifying_grid
+"Fastest pit stop at the 2021 Austrian Grand Prix",pit_stops
+"How many stops did Norris make at the 2023 Dutch GP?",pit_stops
+"Average pit stops per driver at Hungary 2022",pit_stops
+"Who pitted the most at the 2016 Brazilian Grand Prix?",pit_stops
+"When did Verstappen pit at Silverstone 2020?",pit_stops
+"Pit stop times at the 2019 German Grand Prix",pit_stops
+"Who collected the most points in the 2016 season?",season_history
+"Which drivers moved teams from 2023 to 2024?",season_history
+"How many drivers took part in 2020?",season_history
+"What was the race calendar in 2021?",season_history
+"Which team scored the most points in 2002?",season_history
+"How many races did the 1984 season have?",season_history
+"Which tracks convert front row starts into podiums best?",data_insights
+"Does Leclerc do better at home?",data_insights
+"Which constructors had the most mechanical retirements in 2023?",data_insights
+"Most common retirement causes at Interlagos",data_insights
+"How often does the pole sitter win at Spa?",data_insights
+"How many engine failures were there in 2005?",data_insights
+"Predict Piastri at the 2024 Qatar Grand Prix",podium_prediction
+"Will Hamilton finish top three at the 2019 Monaco GP?",podium_prediction
+"What are the odds of a Sainz podium starting 4th?",podium_prediction
+"Is Bottas likely to make the podium at Monza 2018?",podium_prediction
+"Forecast Russell at the 2023 Spanish GP",podium_prediction
+"Could Albon score a podium from grid 6?",podium_prediction
+"What time is it in Tokyo?",out_of_scope
+"What is Charles Leclerc's net worth?",out_of_scope
+"Which tyre did Hamilton finish on?",out_of_scope
+"Who is the president of Egypt?",out_of_scope
+"How does an F1 engine work?",out_of_scope
+"Recommend a movie for tonight",out_of_scope
+"Who will be world champion in 2035?",out_of_scope

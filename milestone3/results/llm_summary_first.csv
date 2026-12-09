@@ -1,0 +1,7 @@
+model,style,answers,correctness,faithfulness,out_of_scope_refusal,explanation_fidelity,causal_language,mean_latency_s,mean_input_tokens,mean_output_tokens
+allam-2-7b,few_shot,36,0.928,0.906,1.0,,0.028,0.466,651.889,167.0
+allam-2-7b,zero_shot,41,0.881,0.838,1.0,0.6,0.049,0.471,437.22,157.22
+openai/gpt-oss-120b,few_shot,36,0.969,1.0,1.0,,0.0,0.641,599.722,117.833
+openai/gpt-oss-120b,zero_shot,41,1.0,1.0,1.0,0.867,0.0,0.782,424.488,141.39
+qwen/qwen3.8-27b,few_shot,36,0.99,1.0,1.0,,0.028,0.65,588.528,69.111
+qwen/qwen3.8-27b,zero_shot,41,1.0,0.973,1.0,0.867,0.049,0.638,395.171,90.098
